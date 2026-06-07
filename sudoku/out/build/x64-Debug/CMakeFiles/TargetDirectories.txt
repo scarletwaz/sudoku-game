@@ -1,0 +1,8 @@
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/CMakeFiles/edit_cache.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/CMakeFiles/rebuild_cache.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/src/CMakeFiles/sudoku.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/src/CMakeFiles/edit_cache.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/src/CMakeFiles/rebuild_cache.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/tests/CMakeFiles/performance_test.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/tests/CMakeFiles/edit_cache.dir
+C:/Users/王安政/Desktop/sudoku-master/out/build/x64-Debug/tests/CMakeFiles/rebuild_cache.dir

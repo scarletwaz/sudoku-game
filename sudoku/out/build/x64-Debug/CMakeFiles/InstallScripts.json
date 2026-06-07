@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"C:/Users/\u738b\u5b89\u653f/Desktop/sudoku-master/out/build/x64-Debug/cmake_install.cmake",
+		"C:/Users/\u738b\u5b89\u653f/Desktop/sudoku-master/out/build/x64-Debug/src/cmake_install.cmake",
+		"C:/Users/\u738b\u5b89\u653f/Desktop/sudoku-master/out/build/x64-Debug/tests/cmake_install.cmake"
+	],
+	"Parallel" : false
+}
